@@ -1,0 +1,104 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2757
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html>\
+<head>\
+  <meta charset="UTF-8">\
+  <meta name="viewport" content="width=device-width, initial-scale=1">\
+  <title>For Miss Vidhi Kumar</title>\
+\
+  <style>\
+    body \{\
+      margin: 0;\
+      height: 100vh;\
+      background: linear-gradient(135deg, #1f1c2c, #928dab);\
+      display: flex;\
+      justify-content: center;\
+      align-items: center;\
+      font-family: Georgia, serif;\
+    \}\
+\
+    .card \{\
+      background: white;\
+      padding: 28px;\
+      border-radius: 20px;\
+      text-align: center;\
+      width: 90%;\
+      max-width: 360px;\
+      box-shadow: 0 15px 35px rgba(0,0,0,0.3);\
+    \}\
+\
+    h1 \{\
+      font-size: 1.35rem;\
+      color: #b76e79;\
+      margin-bottom: 20px;\
+    \}\
+\
+    button \{\
+      width: 100%;\
+      padding: 14px;\
+      margin-top: 12px;\
+      border-radius: 30px;\
+      border: none;\
+      font-size: 1rem;\
+      cursor: pointer;\
+    \}\
+\
+    .yes \{\
+      background: #b76e79;\
+      color: white;\
+    \}\
+\
+    .no \{\
+      background: #f3e1e3;\
+      color: #b76e79;\
+    \}\
+  </style>\
+</head>\
+\
+<body>\
+\
+  <div class="card" id="app">\
+    <h1>Miss Vidhi Kumar,<br>will you be my Valentine?</h1>\
+    <button class="yes" onclick="yesClicked()">Yes</button>\
+    <button class="no" onclick="noClicked()">No</button>\
+  </div>\
+\
+  <script>\
+    function noClicked() \{\
+      document.getElementById("app").innerHTML =\
+        '<h1>Are you absolutely sure, Miss Kumar?</h1>' +\
+        '<button class="yes" onclick="maybeClicked()">Yes</button>' +\
+        '<button class="no" onclick="reset()">No</button>';\
+    \}\
+\
+    function maybeClicked() \{\
+      document.getElementById("app").innerHTML =\
+        '<h1>So that means YES to being my Valentine?</h1>' +\
+        '<button class="yes" onclick="yesClicked()">Yes</button>' +\
+        '<button class="yes" onclick="yesClicked()">Yes, obviously</button>';\
+    \}\
+\
+    function reset() \{\
+      document.getElementById("app").innerHTML =\
+        '<h1>Miss Vidhi Kumar,<br>will you be my Valentine?</h1>' +\
+        '<button class="yes" onclick="yesClicked()">Yes</button>' +\
+        '<button class="no" onclick="noClicked()">No</button>';\
+    \}\
+\
+    function yesClicked() \{\
+      document.getElementById("app").innerHTML =\
+        '<h1>Perfect choice, Miss Vidhi Kumar</h1>' +\
+        '<p style="color:#b76e79;font-size:1.1rem;">Graceful. Decisive. Excellent taste.</p>' +\
+        '<p>Happy Valentine\'92s</p>';\
+    \}\
+  </script>\
+\
+</body>\
+</html>\
+}
